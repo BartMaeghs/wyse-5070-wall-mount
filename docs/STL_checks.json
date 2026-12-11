@@ -1,0 +1,10 @@
+{
+  "adapter_basket.stl": {
+    "triangles": 168,
+    "non_two_incident_edges": 0
+  },
+  "main_cradle.stl": {
+    "triangles": 4328,
+    "non_two_incident_edges": 0
+  }
+}

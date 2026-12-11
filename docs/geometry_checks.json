@@ -1,0 +1,68 @@
+{
+  "main_cradle": {
+    "valid_BRep": true,
+    "solid_count": 1,
+    "volume_cm3": 147.42,
+    "bounds_mm": [
+      196.0,
+      60.8,
+      194.0
+    ]
+  },
+  "adapter_basket": {
+    "valid_BRep": true,
+    "solid_count": 1,
+    "volume_cm3": 48.2,
+    "bounds_mm": [
+      134.0,
+      64.6,
+      59.0
+    ]
+  },
+  "main_PC_intersection_mm3": 0.0,
+  "tray_PC_intersection_mm3": 0.0,
+  "tray_adapter_intersection_mm3": 0.0,
+  "main_tray_intersection_mm3": 0.0,
+  "basket_lift_collision_mm3": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "basket_forward_removal_collision_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "wall_hole_centres_xz_mm": [
+    [
+      -50,
+      25
+    ],
+    [
+      50,
+      25
+    ],
+    [
+      -50,
+      125
+    ],
+    [
+      50,
+      125
+    ]
+  ],
+  "PC_withdrawal_collision_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "adapter_insertion_collision_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}
